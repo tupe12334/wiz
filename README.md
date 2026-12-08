@@ -133,3 +133,7 @@ challenge's infrastructure without changing the puzzle:
   disappear without an index. This models the same failure mode
   (correlated subquery + no index = O(n²)) that shows up constantly in
   ORMs that can't produce anything but a nested-loop-shaped query.
+
+## Related projects
+
+- [moadim](https://moadim.io/) - loop engineering: build, schedule & run agent loops.
